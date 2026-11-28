@@ -4,7 +4,7 @@
 
 **Technology enthusiast · Humanities graduate · Lifelong learner**
 
-[LinkedIn](https://bd.linkedin.com/in/m0ng) &nbsp; / &nbsp; [Life Monologue](https://life-monologue-journal.adoredvale256.chatgpt.site/) &nbsp; / &nbsp; [Portfolio projects](#selected-work) &nbsp; / &nbsp; [Learning notebook](notes/README.md)
+[LinkedIn](https://bd.linkedin.com/in/m0ng) &nbsp; / &nbsp; [Life Monologue](https://lifemonologue.netlify.app/) &nbsp; / &nbsp; [Portfolio projects](#selected-work) &nbsp; / &nbsp; [Learning notebook](notes/README.md)
 
 </div>
 
@@ -186,7 +186,7 @@ Education becomes more valuable when it can be shared. I am interested in creati
 
 ## Beyond technology
 
-### [Life Monologue](https://life-monologue-journal.adoredvale256.chatgpt.site/)
+### [Life Monologue](https://lifemonologue.netlify.app/)
 
 A philosophical creative project about Stoicism, human nature, resilience and the art of living. It is a space for exploring how ideas help us understand ourselves and navigate uncertainty.
 
@@ -225,6 +225,6 @@ Professional experience spans international client communication, CRM, back-offi
 
 *Education opened a door; curiosity keeps the journey going.*
 
-[LinkedIn](https://bd.linkedin.com/in/m0ng) · [Life Monologue](https://life-monologue-journal.adoredvale256.chatgpt.site/) · [All repositories](https://github.com/Tahdaikhhui?tab=repositories)
+[LinkedIn](https://bd.linkedin.com/in/m0ng) · [Life Monologue](https://lifemonologue.netlify.app/) · [All repositories](https://github.com/Tahdaikhhui?tab=repositories)
 
 </div>
