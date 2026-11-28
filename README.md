@@ -1,73 +1,125 @@
 <div align="center">
 
-<img src="assets/identity.svg" alt="Mongwoiching Marma — Learning across disciplines" width="100%">
+<img src="assets/identity.svg" alt="Mongwoiching Marma — Learning without boundaries" width="100%">
 
-**Humanities graduate · Independent learner · AI-assisted builder**
+### Self-driven learner · Technology enthusiast · Humanities graduate
 
-[LinkedIn](https://bd.linkedin.com/in/m0ng) &nbsp;·&nbsp; [Life Monologue](https://life-monologue-journal.adoredvale256.chatgpt.site/) &nbsp;·&nbsp; [Projects](#selected-projects)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://bd.linkedin.com/in/m0ng)
+[![Life Monologue](https://img.shields.io/badge/Life%20Monologue-Philosophy-146353?style=flat-square&logo=bookstack&logoColor=white)](https://life-monologue-journal.adoredvale256.chatgpt.site/)
+[![GitHub](https://img.shields.io/badge/GitHub-Projects-181717?style=flat-square&logo=github)](https://github.com/Tahdaikhhui?tab=repositories)
 
 </div>
 
 ## About me
 
-I am a first-generation university graduate from Bangladesh, with a background in Pali Language and Literature and a growing interest in technology, artificial intelligence and digital learning.
+<img align="right" src="assets/profile.jpg" width="150" alt="Portrait of Mongwoiching Marma">
 
-Growing up in a remote village with limited educational resources taught me to value learning as an opportunity rather than a certainty. My university education was in the humanities, not computer science. Much of my technical learning has come through independent study, hands-on experimentation, additional coursework and building projects with the help of AI.
+I am a first-generation university graduate from Bangladesh with an academic background in **Pali Language and Literature** and a self-directed interest in technology, cybersecurity, artificial intelligence and education.
 
-I am particularly interested in how technology can make knowledge more accessible, simplify everyday work and help people solve practical problems.
+Growing up in a remote village with limited access to electricity, connectivity and educational resources, I learned to see knowledge as an opportunity rather than a certainty. Long walks to school and working while pursuing my education shaped the way I approach challenges: through patience, practical effort and a willingness to learn.
 
-## How I work and learn
+My formal education began in the humanities, while my curiosity led me towards computing. Through independent study, practical projects and additional technical coursework, I developed working knowledge of **Go and Python**, networking, security and digital tools. I enjoy building useful software, exploring new ideas and applying technology to real-world problems.
 
-| Area | What I do |
-| :--- | :--- |
-| **AI-assisted development** | Use AI tools to explore ideas, generate and refine code, develop prototypes, troubleshoot problems and improve documentation. |
-| **Prompt engineering** | Design structured prompts, define requirements, break complex tasks into smaller steps and iteratively refine AI outputs. |
-| **Technical foundations** | Study programming concepts, software architecture, networking, operating systems and cybersecurity fundamentals. |
-| **Practical problem-solving** | Combine research, testing, technical documentation and workflow design to turn ideas into usable tools. |
-| **Operations & IT support** | Draw on experience in CRM, documentation, client communication, quality control and everyday troubleshooting. |
+What connects my interests is a belief that education is not confined to a single discipline. I want to keep learning, build things with purpose and make knowledge more accessible to others.
 
-I have a conceptual understanding of programming and experience working with code, but I do not consider myself an expert software engineer. Many of my projects are AI-assisted experiments and learning exercises. I value understanding, testing and improving what I build over simply producing more code.
+<br clear="both">
+
+## Areas of interest
+
+<table>
+<tr>
+<td width="50%" valign="top"><b>01 / Computing &amp; software</b><br><br>Programming, automation, network tools, software architecture and practical experimentation.</td>
+<td width="50%" valign="top"><b>02 / Cybersecurity</b><br><br>Application security, network analysis, privacy, defensive tools and responsible vulnerability research.</td>
+</tr>
+<tr>
+<td valign="top"><b>03 / Artificial intelligence</b><br><br>Prompt engineering, AI workflows, emerging intelligence, human–computer collaboration and technology ethics.</td>
+<td valign="top"><b>04 / Education &amp; humanities</b><br><br>Language learning, digital education, philosophy, literature, history and the art of living.</td>
+</tr>
+</table>
+
+## Technology stack
+
+**Programming &amp; project development**
+
+<img src="https://skillicons.dev/icons?i=go,py,git,github,bash,html,css&theme=dark" alt="Go, Python, Git, GitHub, Bash, HTML and CSS">
+
+Go and Python are my main practical programming languages. Other tools support scripting, web projects, version control and documentation.
+
+**Systems, security &amp; infrastructure**
+
+<img src="https://skillicons.dev/icons?i=linux,windows,docker,mysql,netlify,cloudflare&theme=dark" alt="Linux, Windows, Docker, MySQL, Netlify and Cloudflare">
+
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-Network%20analysis-243B53?style=flat-square)
+![Burp Suite](https://img.shields.io/badge/Burp%20Suite-EF7C32?style=flat-square&logo=burpsuite&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
+
+**AI &amp; digital workflows**
+
+![Prompt engineering](https://img.shields.io/badge/Prompt%20engineering-Requirements%20%26%20iteration-635BBD?style=flat-square)
+![AI workflows](https://img.shields.io/badge/AI%20workflows-Research%20%26%20automation-146353?style=flat-square)
+![Documentation](https://img.shields.io/badge/Technical%20documentation-334155?style=flat-square&logo=markdown&logoColor=white)
+
+These are tools and areas I have used or explored, not claims of equal expertise in every technology.
 
 ## Selected projects
 
-| Project | Focus |
+| Project | What it explores |
 | :--- | :--- |
-| [**German Pocket Teacher**](https://github.com/Tahdaikhhui/German-Pocket-Teacher) | An independent language-learning academy project, combining structured lessons, flashcards and pronunciation. |
-| [**TOHKHHUI Learning Hub**](https://github.com/Tahdaikhhui/Tohkkhui-Learning-Hub) | An open-access learning resource for exploring different areas of technology. |
-| [**SnipHawk**](https://github.com/Tahdaikhhui/sniphawk) | A network packet analysis project exploring traffic monitoring and protocol fundamentals. |
-| [**CodeGuard**](https://github.com/Tahdaikhhui/CodeGuard) | A static code analysis project exploring common security vulnerabilities and reporting. |
-| [**NovaEncryptor**](https://github.com/Tahdaikhhui/NovaEncryptor-v2) | An experimental encryption utility for learning about applied cryptography. |
-| [**SecureFileTransferApp**](https://github.com/Tahdaikhhui/SecureFileTransferApp) | A project exploring encrypted file transfer and network communication. |
+| [**German Pocket Teacher**](https://github.com/Tahdaikhhui/German-Pocket-Teacher) | A structured language-learning platform with lessons, vocabulary, flashcards and pronunciation. [Portfolio preview](https://tahdaikhhui.github.io/German-Pocket-Teacher/) |
+| [**TOHKHHUI Learning Hub**](https://github.com/Tahdaikhhui/Tohkkhui-Learning-Hub) | Open learning resources across programming, cybersecurity, AI, cloud and other technical disciplines. |
+| [**SnipHawk**](https://github.com/Tahdaikhhui/sniphawk) | Real-time network packet analysis in Go, with protocol and interface filtering. |
+| [**CodeGuard**](https://github.com/Tahdaikhhui/CodeGuard) | Python-based static code security analysis, reporting and vulnerability detection. |
+| [**NovaEncryptor**](https://github.com/Tahdaikhhui/NovaEncryptor-v2) | A command-line encryption project exploring applied cryptography. |
+| [**SecureFileTransferApp**](https://github.com/Tahdaikhhui/SecureFileTransferApp) | Encrypted file transfer and network communication. |
 
-These repositories document my learning and experimentation. Security-related projects are intended for authorized, educational use; they should not be assumed to have undergone independent security audits.
+Security projects are intended for responsible, authorized use. These repositories reflect ongoing learning, development and experimentation.
 
-## Education and practical experience
+## GitHub activity
 
-- **BA, Pali Language and Literature** — University of Chittagong, 2024.
-- **Postgraduate coursework in cybersecurity** — American International University-Bangladesh (AIUB); completed coursework across two semesters, voluntarily withdrew before completing the diploma.
-- **Additional learning** — IT support, cybersecurity and foundational computer science training.
-- **Professional experience** — international client communication, CRM and back-office operations, independent bug bounty research, and quality control.
-- **Community involvement** — Google Product Experts community support, digital learning and cybersecurity awareness contributions through Skills Canvas, and Green Voice volunteering.
+<div align="center">
 
-## Interests beyond technology
+<img src="https://github-readme-stats.vercel.app/api?username=Tahdaikhhui&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;hide_rank=true" width="49%" alt="Public GitHub activity statistics">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tahdaikhhui&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" width="40%" alt="Languages represented in public repositories">
 
-<table>
-<tr><td width="50%"><strong>Philosophy &amp; the humanities</strong><br>Stoicism, Eastern and Western thought, literature, ethics and human nature.</td><td width="50%"><strong>Artificial intelligence</strong><br>Human–AI collaboration, emerging technologies, their limitations and implications.</td></tr>
-<tr><td><strong>Languages &amp; education</strong><br>Language learning, accessible educational resources and independent study.</td><td><strong>Creative work</strong><br>Writing, philosophical essays, digital storytelling and reflective content.</td></tr>
-</table>
+<img src="https://streak-stats.demolab.com/?user=Tahdaikhhui&amp;theme=tokyonight&amp;hide_border=true" width="75%" alt="GitHub contribution streak">
 
-## Life Monologue
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Tahdaikhhui&amp;theme=tokyo-night&amp;hide_border=true&amp;area=true" width="100%" alt="GitHub contribution activity graph">
 
-[**Life Monologue**](https://life-monologue-journal.adoredvale256.chatgpt.site/) is my philosophical creative project. It explores the art of living, resilience, self-discipline and the practical relevance of philosophy to ordinary life.
+</div>
 
-It grew from my experiences of pursuing education under difficult circumstances and my interest in how philosophical ideas can help us navigate uncertainty and adversity. It is a space for reflection rather than a platform for claiming to have all the answers.
+<sub>Live cards are generated by third-party services from available public GitHub data. Repository language percentages describe code composition, not proficiency.</sub>
+
+## Education &amp; professional background
+
+| Education | Institution |
+| :--- | :--- |
+| **BA — Pali Language and Literature (2024)** | University of Chittagong |
+| **Postgraduate coursework — Cybersecurity (two semesters, diploma not completed)** | American International University-Bangladesh |
+| **Computer science training (six months)** | Bangladesh Youth Development Institute |
+
+My professional experience includes international client communication, CRM and back-office operations, quality control, independent security research and practical IT support.
+
+My additional learning includes Google IT Support and Cybersecurity professional certificate programs, IBM Cybersecurity Analyst training, practical ethical hacking and security operations coursework.
+
+## Learning, teaching &amp; community
+
+Learning becomes more meaningful when it can be shared. I have contributed to the Google Product Experts community through troubleshooting and documentation, supported digital-learning research and online-safety writing through Skills Canvas, and participated in Green Voice educational and environmental volunteering.
+
+I am interested in creating accessible resources for learners who may not have access to conventional educational opportunities.
+
+## Beyond technology
+
+**[Life Monologue](https://life-monologue-journal.adoredvale256.chatgpt.site/)** is a creative project about philosophy, human nature, Stoicism and the art of living. It explores how ideas can help us navigate adversity, cultivate discipline and understand ourselves more clearly.
+
+I also enjoy exploring books, languages, intellectual history, and the relationship between technological progress and human wisdom.
 
 ---
 
 <div align="center">
 
-*Learning is not confined to a degree, a profession or a single discipline.*
+*Education opened a door; curiosity keeps the journey going.*
 
-[LinkedIn](https://bd.linkedin.com/in/m0ng) · [Life Monologue](https://life-monologue-journal.adoredvale256.chatgpt.site/) · [All repositories](https://github.com/Tahdaikhhui?tab=repositories)
+[LinkedIn](https://bd.linkedin.com/in/m0ng) · [Life Monologue](https://life-monologue-journal.adoredvale256.chatgpt.site/) · [Explore my repositories](https://github.com/Tahdaikhhui?tab=repositories)
 
 </div>
