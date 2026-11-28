@@ -18,7 +18,7 @@ I am a first-generation university graduate from Bangladesh with an academic bac
 
 Growing up in a remote village with limited access to electricity, connectivity and educational resources, I learned to see knowledge as an opportunity rather than a certainty. Long walks to school and working while pursuing my education shaped the way I approach challenges: through patience, practical effort and a willingness to learn.
 
-My formal education began in the humanities, while my curiosity led me towards computing. Through independent study, practical projects and additional technical coursework, I developed working knowledge of **Go and Python**, networking, security and digital tools. I enjoy building useful software, exploring new ideas and applying technology to real-world problems.
+My formal education began in the humanities, while my curiosity led me towards computing. Through independent study, practical projects and additional technical coursework, I developed working knowledge of **Go and Python**, networking, security and digital tools. I enjoy building useful software, exploring new ideas and applying technology to real-world problems. I also work with modern AI models and coding agents, including open-source terminal tools, as part of my broader approach to research, programming and problem-solving.
 
 What connects my interests is a belief that education is not confined to a single discipline. I want to keep learning, build things with purpose and make knowledge more accessible to others.
 
@@ -39,28 +39,62 @@ What connects my interests is a belief that education is not confined to a singl
 
 ## Technology stack
 
-**Programming &amp; project development**
+### Programming & application development
 
-<img src="https://skillicons.dev/icons?i=go,py,git,github,bash,html,css&theme=dark" alt="Go, Python, Git, GitHub, Bash, HTML and CSS">
+<img src="https://skillicons.dev/icons?i=go,py,js,html,css,bash,powershell,mysql&theme=dark&perline=8" alt="Go, Python, JavaScript, HTML, CSS, Bash, PowerShell and MySQL">
 
-Go and Python are my main practical programming languages. Other tools support scripting, web projects, version control and documentation.
+| Focus | Tools & practical applications |
+| :--- | :--- |
+| Core programming | **Go & Python** — independently learned through CLI utilities, network tools, automation and security projects. |
+| Web development | JavaScript, HTML5, CSS3, JSON and REST APIs — interactive websites and data-driven learning applications. |
+| Scripting & data | Bash, PowerShell and SQL/MySQL — command-line workflows, automation and data handling. |
+| Frameworks & libraries | Flask, libpcap and Python libraries for web APIs, packet analysis and cryptographic utilities. |
 
-**Systems, security &amp; infrastructure**
+### AI models, agents & development environments
 
-<img src="https://skillicons.dev/icons?i=linux,windows,docker,mysql,netlify,cloudflare&theme=dark" alt="Linux, Windows, Docker, MySQL, Netlify and Cloudflare">
+<div align="left">
+
+![ChatGPT](https://img.shields.io/badge/ChatGPT-GPT--6%20Astra-10A37F?style=for-the-badge&logo=openai&logoColor=white)
+![Claude](https://img.shields.io/badge/Anthropic-Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![Antigravity](https://img.shields.io/badge/Google-Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![OpenCode](https://img.shields.io/badge/OpenCode-Open%20Source%20CLI-242933?style=for-the-badge&logo=gnubash&logoColor=white)
+![DeepSeek](https://img.shields.io/badge/DeepSeek-Model%20exploration-4D6BFE?style=for-the-badge)
+![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-Workflow%20Design-7664D8?style=for-the-badge)
+
+</div>
+
+| Tool or ecosystem | Focus |
+| :--- | :--- |
+| **ChatGPT · GPT-6 Astra** | Research, reasoning, planning, software development and project iteration. |
+| **Anthropic Claude** | Exploring AI-supported reasoning, writing and coding workflows. |
+| **Google Antigravity** | Agent-oriented development environments and project workflows. |
+| **OpenCode CLI** | Open-source, terminal-based coding agent; working with multiple model providers and project files. |
+| **DeepSeek** | Model exploration and practical terminal-agent tasks through OpenCode. |
+
+I am interested in both proprietary and open-source AI ecosystems, including how agents interact with repositories, terminals and development tools. My focus is on defining clear requirements, designing effective prompts, reviewing generated code, testing results and refining workflows — not simply generating output.
+
+### Systems, security & infrastructure
+
+<img src="https://skillicons.dev/icons?i=linux,windows,docker,git,github,netlify,cloudflare&theme=dark" alt="Linux, Windows, Docker, Git, GitHub, Netlify and Cloudflare">
 
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
 ![Nmap](https://img.shields.io/badge/Nmap-Network%20analysis-243B53?style=flat-square)
 ![Burp Suite](https://img.shields.io/badge/Burp%20Suite-EF7C32?style=flat-square&logo=burpsuite&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
+![Kali Linux](https://img.shields.io/badge/Kali%20Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
+![Netlify CLI](https://img.shields.io/badge/Netlify%20CLI-00AD9F?style=flat-square&logo=netlify&logoColor=white)
 
-**AI &amp; digital workflows**
+Network analysis, operating systems, responsible vulnerability research, version control, containerized projects, static hosting and command-line deployment.
 
-![Prompt engineering](https://img.shields.io/badge/Prompt%20engineering-Requirements%20%26%20iteration-635BBD?style=flat-square)
-![AI workflows](https://img.shields.io/badge/AI%20workflows-Research%20%26%20automation-146353?style=flat-square)
-![Documentation](https://img.shields.io/badge/Technical%20documentation-334155?style=flat-square&logo=markdown&logoColor=white)
+### Research, automation & professional workflows
 
-These are tools and areas I have used or explored, not claims of equal expertise in every technology.
+![Documentation](https://img.shields.io/badge/Markdown-Documentation-334155?style=flat-square&logo=markdown&logoColor=white)
+![Microsoft 365](https://img.shields.io/badge/Microsoft%20Office-Operations-D83B01?style=flat-square)
+![Google Workspace](https://img.shields.io/badge/Google%20Workspace-Collaboration-4285F4?style=flat-square&logo=google&logoColor=white)
+![Bitrix24](https://img.shields.io/badge/Bitrix24-CRM-168DD2?style=flat-square)
+
+Technical documentation, structured research, workflow automation, CRM, IT troubleshooting and accessible digital learning.
+
+<sub>This stack reflects tools I use or explore in practical projects. Go and Python are my primary programming languages; the other technologies and AI tools represent working exposure and ongoing learning, not equal proficiency or model-development expertise.</sub>
 
 ## Selected projects
 
