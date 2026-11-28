@@ -1,45 +1,119 @@
 <div align="center">
 
-<img src="assets/identity.svg" alt="Mongwoiching Marma — Learning without boundaries" width="100%">
+<img src="assets/identity.svg" alt="Mongwoiching Marma — Learn deeply. Build thoughtfully." width="100%">
 
-### Self-driven learner · Technology enthusiast · Humanities graduate
+**Technology enthusiast · Humanities graduate · Lifelong learner**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://bd.linkedin.com/in/m0ng)
-[![Life Monologue](https://img.shields.io/badge/Life%20Monologue-Philosophy-146353?style=flat-square&logo=bookstack&logoColor=white)](https://life-monologue-journal.adoredvale256.chatgpt.site/)
-[![GitHub](https://img.shields.io/badge/GitHub-Projects-181717?style=flat-square&logo=github)](https://github.com/Tahdaikhhui?tab=repositories)
+[LinkedIn](https://bd.linkedin.com/in/m0ng) &nbsp; / &nbsp; [Life Monologue](https://life-monologue-journal.adoredvale256.chatgpt.site/) &nbsp; / &nbsp; [Portfolio projects](#selected-work) &nbsp; / &nbsp; [Learning notebook](notes/README.md)
 
 </div>
 
-## About me
+## About
 
-<img align="right" src="assets/profile.jpg" width="150" alt="Portrait of Mongwoiching Marma">
+<img align="right" src="assets/profile.jpg" width="140" alt="Mongwoiching Marma">
 
-I am a first-generation university graduate from Bangladesh with an academic background in **Pali Language and Literature** and a self-directed interest in technology, cybersecurity, artificial intelligence and education.
+I grew up in a remote village where access to electricity, connectivity and educational resources was limited. Long walks to school and working to support my education shaped a lasting appreciation for knowledge. Becoming a first-generation university graduate was not the end of that journey; it opened new possibilities.
 
-Growing up in a remote village with limited access to electricity, connectivity and educational resources, I learned to see knowledge as an opportunity rather than a certainty. Long walks to school and working while pursuing my education shaped the way I approach challenges: through patience, practical effort and a willingness to learn.
+My academic foundation is in **Pali Language and Literature**, but my curiosity has taken me into computer science, cybersecurity, artificial intelligence and digital education. I learned much of my practical Go and Python programming through independent study, experimentation and projects, alongside formal technical coursework.
 
-My formal education began in the humanities, while my curiosity led me towards computing. Through independent study, practical projects and additional technical coursework, I developed working knowledge of **Go and Python**, networking, security and digital tools. I enjoy building useful software, exploring new ideas and applying technology to real-world problems. I also work with modern AI models and coding agents, including open-source terminal tools, as part of my broader approach to research, programming and problem-solving.
-
-What connects my interests is a belief that education is not confined to a single discipline. I want to keep learning, build things with purpose and make knowledge more accessible to others.
+I enjoy understanding how things work, turning ideas into useful tools and sharing what I learn. Philosophy remains central to how I think about progress: what we know matters, but so does what we do with it.
 
 <br clear="both">
 
-## Areas of interest
+## Selected work
 
 <table>
 <tr>
-<td width="50%" valign="top"><b>01 / Computing &amp; software</b><br><br>Programming, automation, network tools, software architecture and practical experimentation.</td>
-<td width="50%" valign="top"><b>02 / Cybersecurity</b><br><br>Application security, network analysis, privacy, defensive tools and responsible vulnerability research.</td>
+<td width="50%" valign="top">
+
+**01 / Education &amp; accessibility**
+
+### [German Pocket Teacher](https://github.com/Tahdaikhhui/German-Pocket-Teacher)
+
+A language-learning academy project exploring structured curricula, active recall, bilingual pronunciation and browser-based learning.
+
+`EdTech` `Web applications` `Learning design`
+
+[Explore the portfolio preview](https://tahdaikhhui.github.io/German-Pocket-Teacher/)
+
+</td>
+<td width="50%" valign="top">
+
+**02 / Open learning**
+
+### [TOHKHHUI Learning Hub](https://github.com/Tahdaikhhui/Tohkkhui-Learning-Hub)
+
+An open learning resource with structured paths across technology disciplines, documentation and community-oriented learning.
+
+`Open education` `Documentation` `Automation`
+
+[Explore the learning hub](https://github.com/Tahdaikhhui/Tohkkhui-Learning-Hub)
+
+</td>
 </tr>
 <tr>
-<td valign="top"><b>03 / Artificial intelligence</b><br><br>Prompt engineering, AI workflows, emerging intelligence, human–computer collaboration and technology ethics.</td>
-<td valign="top"><b>04 / Education &amp; humanities</b><br><br>Language learning, digital education, philosophy, literature, history and the art of living.</td>
+<td valign="top">
+
+**03 / Networks &amp; systems**
+
+### [SnipHawk](https://github.com/Tahdaikhhui/sniphawk)
+
+Go-based packet analysis with protocol and interface filters, designed to explore network monitoring.
+
+`Go` `libpcap` `CLI`
+
+[View source and documentation](https://github.com/Tahdaikhhui/sniphawk)
+
+</td>
+<td valign="top">
+
+**04 / Application security**
+
+### [CodeGuard](https://github.com/Tahdaikhhui/CodeGuard)
+
+Python-based static code analysis with severity classification and reporting, exploring the detection of common security weaknesses.
+
+`Python` `REST API` `Docker`
+
+[View source and documentation](https://github.com/Tahdaikhhui/CodeGuard)
+
+</td>
 </tr>
 </table>
 
-## Technology stack
+**Also exploring:** [NovaEncryptor](https://github.com/Tahdaikhhui/NovaEncryptor-v2) · [SecureFileTransferApp](https://github.com/Tahdaikhhui/SecureFileTransferApp) · [SentinelMind AI](https://github.com/Tahdaikhhui/sentinelmind-ai)
 
-### Programming & application development
+Security projects are for authorized, educational use. Their published features do not imply independent security certification. [Project notes and limitations](notes/projects.md)
+
+## Questions I am exploring
+
+| Area | Questions that guide my learning |
+| :--- | :--- |
+| Computing | How can software be made simpler, more reliable and easier to maintain? |
+| Cybersecurity | How can systems be understood and tested responsibly? |
+| Artificial intelligence | How can intelligent tools improve human judgment without replacing it? |
+| Education | How can structured, affordable learning reach people with fewer opportunities? |
+| Philosophy | How can ancient ideas inform the challenges of a technological society? |
+
+## How I approach projects
+
+`Understand → Design → Build → Test → Document → Refine`
+
+Start with a real problem, study the foundations, define the scope, build a working solution and improve it through evidence. I use modern AI agents and open-source tools within this process, alongside programming, research and verification.
+
+[Read my project evaluation checklist](notes/project-checklist.md) · [Explore my learning roadmap](notes/README.md)
+
+## Working toolkit
+
+<img src="https://skillicons.dev/icons?i=go,py,js,html,css,bash,powershell,mysql,linux,docker,git,github&theme=dark&perline=12" alt="Go, Python, JavaScript, HTML, CSS, Bash, PowerShell, MySQL, Linux, Docker, Git and GitHub">
+
+**Go & Python** · Web development · Networking · Cybersecurity · Prompt engineering · Agent workflows
+
+<details>
+<summary><b>Explore the full technology and AI stack</b></summary>
+
+
+#### Programming & application development
 
 <img src="https://skillicons.dev/icons?i=go,py,js,html,css,bash,powershell,mysql&theme=dark&perline=8" alt="Go, Python, JavaScript, HTML, CSS, Bash, PowerShell and MySQL">
 
@@ -50,7 +124,7 @@ What connects my interests is a belief that education is not confined to a singl
 | Scripting & data | Bash, PowerShell and SQL/MySQL — command-line workflows, automation and data handling. |
 | Frameworks & libraries | Flask, libpcap and Python libraries for web APIs, packet analysis and cryptographic utilities. |
 
-### AI models, agents & development environments
+#### AI models, agents & development environments
 
 <div align="left">
 
@@ -73,7 +147,7 @@ What connects my interests is a belief that education is not confined to a singl
 
 I am interested in both proprietary and open-source AI ecosystems, including how agents interact with repositories, terminals and development tools. My focus is on defining clear requirements, designing effective prompts, reviewing generated code, testing results and refining workflows — not simply generating output.
 
-### Systems, security & infrastructure
+#### Systems, security & infrastructure
 
 <img src="https://skillicons.dev/icons?i=linux,windows,docker,git,github,netlify,cloudflare&theme=dark" alt="Linux, Windows, Docker, Git, GitHub, Netlify and Cloudflare">
 
@@ -85,7 +159,7 @@ I am interested in both proprietary and open-source AI ecosystems, including how
 
 Network analysis, operating systems, responsible vulnerability research, version control, containerized projects, static hosting and command-line deployment.
 
-### Research, automation & professional workflows
+#### Research, automation & professional workflows
 
 ![Documentation](https://img.shields.io/badge/Markdown-Documentation-334155?style=flat-square&logo=markdown&logoColor=white)
 ![Microsoft 365](https://img.shields.io/badge/Microsoft%20Office-Operations-D83B01?style=flat-square)
@@ -96,57 +170,54 @@ Technical documentation, structured research, workflow automation, CRM, IT troub
 
 <sub>This stack reflects tools I use or explore in practical projects. Go and Python are my primary programming languages; the other technologies and AI tools represent working exposure and ongoing learning, not equal proficiency or model-development expertise.</sub>
 
-## Selected projects
 
-| Project | What it explores |
+</details>
+
+## Learning, teaching & community
+
+| Contribution | Focus |
 | :--- | :--- |
-| [**German Pocket Teacher**](https://github.com/Tahdaikhhui/German-Pocket-Teacher) | A structured language-learning platform with lessons, vocabulary, flashcards and pronunciation. [Portfolio preview](https://tahdaikhhui.github.io/German-Pocket-Teacher/) |
-| [**TOHKHHUI Learning Hub**](https://github.com/Tahdaikhhui/Tohkkhui-Learning-Hub) | Open learning resources across programming, cybersecurity, AI, cloud and other technical disciplines. |
-| [**SnipHawk**](https://github.com/Tahdaikhhui/sniphawk) | Real-time network packet analysis in Go, with protocol and interface filtering. |
-| [**CodeGuard**](https://github.com/Tahdaikhhui/CodeGuard) | Python-based static code security analysis, reporting and vulnerability detection. |
-| [**NovaEncryptor**](https://github.com/Tahdaikhhui/NovaEncryptor-v2) | A command-line encryption project exploring applied cryptography. |
-| [**SecureFileTransferApp**](https://github.com/Tahdaikhhui/SecureFileTransferApp) | Encrypted file transfer and network communication. |
+| **Google Product Experts** | Community troubleshooting and technical documentation. |
+| **Skills Canvas** | Digital learning research and cybersecurity awareness writing. |
+| **Green Voice** | Educational and environmental volunteering, including lessons for remote students. |
+| **TOHKHHUI** | Organizing open technical learning resources. |
 
-Security projects are intended for responsible, authorized use. These repositories reflect ongoing learning, development and experimentation.
-
-## GitHub activity
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Tahdaikhhui&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;hide_rank=true" width="49%" alt="Public GitHub activity statistics">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tahdaikhhui&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" width="40%" alt="Languages represented in public repositories">
-
-<img src="https://streak-stats.demolab.com/?user=Tahdaikhhui&amp;theme=tokyonight&amp;hide_border=true" width="75%" alt="GitHub contribution streak">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Tahdaikhhui&amp;theme=tokyo-night&amp;hide_border=true&amp;area=true" width="100%" alt="GitHub contribution activity graph">
-
-</div>
-
-<sub>Live cards are generated by third-party services from available public GitHub data. Repository language percentages describe code composition, not proficiency.</sub>
-
-## Education &amp; professional background
-
-| Education | Institution |
-| :--- | :--- |
-| **BA — Pali Language and Literature (2024)** | University of Chittagong |
-| **Postgraduate coursework — Cybersecurity (two semesters, diploma not completed)** | American International University-Bangladesh |
-| **Computer science training (six months)** | Bangladesh Youth Development Institute |
-
-My professional experience includes international client communication, CRM and back-office operations, quality control, independent security research and practical IT support.
-
-My additional learning includes Google IT Support and Cybersecurity professional certificate programs, IBM Cybersecurity Analyst training, practical ethical hacking and security operations coursework.
-
-## Learning, teaching &amp; community
-
-Learning becomes more meaningful when it can be shared. I have contributed to the Google Product Experts community through troubleshooting and documentation, supported digital-learning research and online-safety writing through Skills Canvas, and participated in Green Voice educational and environmental volunteering.
-
-I am interested in creating accessible resources for learners who may not have access to conventional educational opportunities.
+Education becomes more valuable when it can be shared. I am interested in creating resources that help others learn independently, especially where access to formal opportunities is limited.
 
 ## Beyond technology
 
-**[Life Monologue](https://life-monologue-journal.adoredvale256.chatgpt.site/)** is a creative project about philosophy, human nature, Stoicism and the art of living. It explores how ideas can help us navigate adversity, cultivate discipline and understand ourselves more clearly.
+### [Life Monologue](https://life-monologue-journal.adoredvale256.chatgpt.site/)
 
-I also enjoy exploring books, languages, intellectual history, and the relationship between technological progress and human wisdom.
+A philosophical creative project about Stoicism, human nature, resilience and the art of living. It is a space for exploring how ideas help us understand ourselves and navigate uncertainty.
+
+My broader interests include literature, intellectual history, Eastern and Western philosophy, language learning, emerging intelligence and the relationship between technological progress and human wisdom.
+
+## Academic & professional background
+
+- **BA, Pali Language and Literature** — University of Chittagong, 2024.
+- **Postgraduate cybersecurity coursework** — American International University-Bangladesh; two semesters completed, diploma not completed.
+- **Additional training** — computer science foundations, Google IT Support, Google Cybersecurity, IBM Cybersecurity Analyst, practical ethical hacking and security operations.
+
+Professional experience spans international client communication, CRM, back-office operations, quality control, technical support and independent bug bounty research.
+
+<details>
+<summary><b>GitHub activity & contribution statistics</b></summary>
+<br>
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=Tahdaikhhui&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;hide_rank=true" width="49%" alt="GitHub activity statistics">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tahdaikhhui&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" width="40%" alt="Repository language composition">
+
+<img src="https://streak-stats.demolab.com/?user=Tahdaikhhui&amp;theme=tokyonight&amp;hide_border=true" width="75%" alt="Contribution streak">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Tahdaikhhui&amp;theme=tokyo-night&amp;hide_border=true&amp;area=true" width="100%" alt="Contribution activity graph">
+
+</div>
+
+<sub>These external cards depend on third-party service availability. Language composition is not a proficiency score.</sub>
+
+</details>
 
 ---
 
@@ -154,6 +225,6 @@ I also enjoy exploring books, languages, intellectual history, and the relations
 
 *Education opened a door; curiosity keeps the journey going.*
 
-[LinkedIn](https://bd.linkedin.com/in/m0ng) · [Life Monologue](https://life-monologue-journal.adoredvale256.chatgpt.site/) · [Explore my repositories](https://github.com/Tahdaikhhui?tab=repositories)
+[LinkedIn](https://bd.linkedin.com/in/m0ng) · [Life Monologue](https://life-monologue-journal.adoredvale256.chatgpt.site/) · [All repositories](https://github.com/Tahdaikhhui?tab=repositories)
 
 </div>

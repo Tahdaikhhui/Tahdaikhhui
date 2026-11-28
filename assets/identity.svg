@@ -1,25 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="title desc">
-<title id="title">Mongwoiching Marma — learning without boundaries</title><desc id="desc">Humanities, technology, philosophy and independent learning.</desc>
-<defs>
-<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#090f1d"/><stop offset=".58" stop-color="#112238"/><stop offset="1" stop-color="#123936"/></linearGradient>
-<linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#4ee3df"/><stop offset="1" stop-color="#7c9afc"/></linearGradient>
-<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#9bc9db" stroke-opacity=".075"/></pattern>
-</defs>
-<rect width="1280" height="320" rx="16" fill="url(#bg)"/><rect width="1280" height="320" rx="16" fill="url(#grid)"/><rect x="17" y="17" width="1246" height="286" rx="8" fill="none" stroke="#92b9cb" stroke-opacity=".22"/>
-<g font-family="Arial,Helvetica,sans-serif">
-<circle cx="57" cy="56" r="4" fill="#58e1d4"/><text x="72" y="61" font-size="13" letter-spacing="3" fill="#9bd6d1">INDEPENDENT LEARNING / BANGLADESH</text>
-<text x="51" y="130" font-size="57" font-weight="700" letter-spacing="-1.8" fill="#f3f6fa">Mongwoiching Marma</text>
-<text x="55" y="179" font-family="Georgia,serif" font-size="33" fill="#d0e4ee">Learning without boundaries.</text>
-<path d="M55 204H797" stroke="url(#accent)" stroke-width="2" opacity=".8"/>
-<text x="55" y="240" font-size="19" fill="#b5cad7">Technology · Cybersecurity · Artificial intelligence · Philosophy</text>
-<text x="55" y="273" font-size="13" letter-spacing="2" fill="#7da9b7">HUMANITIES / PRACTICAL PROJECTS / OPEN LEARNING</text>
-</g>
-<g transform="translate(1090 157)" fill="none" stroke="#5de0d0">
-<circle r="116" opacity=".18"/><circle r="96" opacity=".48"/><circle r="74" opacity=".22"/>
-<path d="M-116 0H116M0-116V116M-82-82L82 82M82-82L-82 82" opacity=".13"/>
-<path d="M-91-30L-55-71 1-95 66-70 95 0 65 69 0 96-68 65-91-30Z" opacity=".30"/>
-<path d="M0 48Q-35 22-62 35V-43Q-35-52 0-25Q35-52 62-43V35Q35 22 0 48ZM0-25V48" stroke="#c5e8ed" stroke-width="2.4" stroke-linejoin="round"/>
-<circle cy="-96" r="5" fill="#5de0d0" stroke="none"/><circle cx="96" r="4" fill="#829efb" stroke="none"/><circle cy="96" r="4" fill="#5de0d0" stroke="none"/><circle cx="-96" r="4" fill="#829efb" stroke="none"/>
-</g>
-<text x="1228" y="281" font-family="monospace" font-size="11" fill="#8db9c7" text-anchor="end" letter-spacing="1">LEARN / BUILD / SHARE</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-labelledby="t d">
+<title id="t">Mongwoiching Marma — Learn deeply. Build thoughtfully.</title><desc id="d">Minimal dark editorial banner with an abstract constellation of connected ideas.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080d18"/><stop offset=".64" stop-color="#101e2d"/><stop offset="1" stop-color="#142e35"/></linearGradient><radialGradient id="halo"><stop stop-color="#347a80" stop-opacity=".23"/><stop offset="1" stop-color="#347a80" stop-opacity="0"/></radialGradient><linearGradient id="rule"><stop stop-color="#7ce1d2"/><stop offset="1" stop-color="#7ce1d2" stop-opacity="0"/></linearGradient><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#80b5c7" stroke-opacity=".045"/></pattern></defs>
+<rect width="1280" height="300" rx="14" fill="url(#bg)"/><rect width="1280" height="300" rx="14" fill="url(#grid)"/><ellipse cx="1040" cy="150" rx="230" ry="145" fill="url(#halo)"/>
+<g font-family="Arial,Helvetica,sans-serif"><text x="60" y="112" font-size="57" font-weight="700" letter-spacing="-2.3" fill="#f1f5f9">Mongwoiching Marma</text><text x="63" y="162" font-size="30" font-family="Georgia,serif" fill="#c9e4e3">Learn deeply. Build thoughtfully.</text><path d="M63 187H725" stroke="url(#rule)" stroke-width="1.5"/><text x="63" y="225" font-size="18" fill="#9db8c9">Technology, philosophy &amp; the pursuit of knowledge.</text></g>
+<g transform="translate(1050 150)" fill="none" stroke="#87d9d1"><circle r="115" opacity=".13"/><circle r="87" opacity=".26"/><circle r="56" opacity=".18"/><ellipse rx="115" ry="45" transform="rotate(-32)" opacity=".36"/><ellipse rx="115" ry="45" transform="rotate(42)" opacity=".36"/><path d="M-93 -62 30 -82 105 -25 75 74 -34 82 -109 31Z" opacity=".32"/><path d="M-93 -62 75 74M30 -82 -34 82M105 -25 -109 31" opacity=".2"/><path d="M-30 -12Q-15 -19 0 -9Q15 -19 30 -12V24Q15 17 0 28Q-15 17 -30 24ZM0 -9V28" stroke="#bce8df" stroke-width="2.2" stroke-linejoin="round"/><g fill="#8be4d5" stroke="none"><circle cx="-93" cy="-62" r="3.5"/><circle cx="30" cy="-82" r="3.5"/><circle cx="105" cy="-25" r="4"/><circle cx="75" cy="74" r="3"/><circle cx="-34" cy="82" r="3"/><circle cx="-109" cy="31" r="3.5"/></g></g>
+<path d="M18 44V18H44M1236 282H1262V256" stroke="#8bd7cf" opacity=".55" stroke-width="1.4" fill="none"/>
 </svg>
